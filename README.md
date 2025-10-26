@@ -121,6 +121,6 @@ Then open the URL (usually `http://localhost:8501`) to test messages interactive
 
 ## 👤 Author
 **Your Name**  
-📧 your.email@example.com  
-💼 [LinkedIn Profile](https://www.linkedin.com/in/your-link)  
-🌐 [Portfolio / GitHub](https://github.com/your-username)
+📧 dhinoopbaiju@gmail.com  
+💼 [LinkedIn Profile](https://www.linkedin.com/in/dhinoop-baiju/)  
+
